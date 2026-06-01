@@ -1,0 +1,20 @@
+# ── 第三方发行版（请自行下载，见 README）────────────────────
+spark-3.4.4-bin-hadoop3/
+hadoop-3.3.6/
+
+# ── Maven 构建产物 ────────────────────────────────────────────
+**/target/
+dependency-reduced-pom.xml
+
+# ── 运行输出（本地生成，含机器路径/主机名）────────────────────
+results/spark_output/
+results/mr_output/
+results/run_log.txt
+results/benchmark/
+
+# ── IDE / OS ──────────────────────────────────────────────────
+.idea/
+.vscode/
+*.iml
+.DS_Store
+*~
